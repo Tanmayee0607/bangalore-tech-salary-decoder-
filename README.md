@@ -50,5 +50,5 @@ This project analyzes salary trends of 1,000 Bengaluru tech professionals. It fo
 
 ## Author
 
-B R Tanmaye
+B R Tanmayee
 Second-Year B.Tech CSE (Data Science)
